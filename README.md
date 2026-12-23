@@ -1,16 +1,24 @@
-## Hi there 👋
+# SOWL TECH
 
-<!--
-**sowltech/sowltech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Governed AI tools for solo founders — built in the UK. Proof over hype.**
 
-Here are some ideas to get you started:
+SOWL TECH LTD builds tested, practical AI products: operator kits, world-building tools, governance packs and AI workflow systems that one founder can run.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Shop
+- 13 paid products + free starter packs: https://sowltec.com
+- Store: https://sowltech.gumroad.com
+- Free: 99 AI Shortcuts guide, World Forge Free Starter, AI Coding First Win, Ship Your First AI Agent
+
+## Flagships
+- SOWL Governance Kit — £79
+- Company Skill Tree — £59
+- AI Receptionist DIY Kit — £49
+- Operator OS Founder — £39
+
+## Everywhere
+- Instagram / TikTok: @sowltec
+- X / YouTube: @SowlTech
+- LinkedIn: Saint Elmo
+- Linktree: https://linktr.ee/sowltech
+
+Contact: st_elmo@sowltec.com
